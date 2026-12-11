@@ -1,0 +1,45 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+email-validator
+
+# Database
+sqlalchemy
+psycopg[binary]
+alembic
+
+# Data Science
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+
+# Deep Learning and NLP
+tensorflow
+nltk
+spacy
+transformers
+
+# Visualization and Explainable AI
+matplotlib
+seaborn
+plotly
+shap
+
+# Security
+python-jose[cryptography]
+pwdlib[argon2]
+
+# File Processing
+openpyxl
+pyarrow
+
+# Testing and Development
+pytest
+httpx
+jupyterlab
+ipykernel
